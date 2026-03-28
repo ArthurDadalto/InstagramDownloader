@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>InstaDownloader - Baixe vídeos do Instagram rapidamente</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <meta name="description" content="Baixe vídeos públicos do Instagram com a melhor qualidade. Rápido, fácil e gratuito.">
+</head>
+<body>
+  <div class="background-elements">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+  </div>
+  
+  <div class="container">
+    <header>
+      <h1>Insta<span>Downloader</span></h1>
+      <p>Baixe seus vídeos favoritos do Instagram instantaneamente e em alta qualidade.</p>
+    </header>
+
+    <main>
+      <form id="download-form">
+        <div class="input-group">
+          <input type="url" id="video-url" placeholder="Cole aqui o link do vídeo do Instagram..." required>
+          <button type="submit" id="download-btn">
+            <span class="btn-text">Baixar Vídeo</span>
+            <div class="loader-spinner" id="loader"></div>
+          </button>
+        </div>
+        <div id="status-message" class="message hidden"></div>
+      </form>
+
+      <section class="instructions">
+        <h2>Como funciona?</h2>
+        <div class="steps">
+          <div class="step">
+            <div class="step-number">1</div>
+            <p>Vá até o Instagram e copie o link do vídeo desejado (Reels ou Post).</p>
+          </div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <p>Cole o link na caixa de texto acima.</p>
+          </div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <p>Clique em <strong>Baixar Vídeo</strong> e aguarde o download iniciar.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 InstaDownloader. Feito para facilitar sua vida digital.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
